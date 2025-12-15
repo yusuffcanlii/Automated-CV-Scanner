@@ -1,0 +1,4 @@
+Name: Kasia
+Role: Developer
+Skills: Python, Excel, CSS
+Experience: 2 Years

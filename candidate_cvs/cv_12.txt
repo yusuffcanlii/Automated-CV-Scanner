@@ -1,0 +1,4 @@
+Name: Ahmet
+Role: Developer
+Skills: English, Turkish, Excel
+Experience: 2 Years

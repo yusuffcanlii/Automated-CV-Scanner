@@ -1,0 +1,4 @@
+Name: Kasia
+Role: Developer
+Skills: English, C++, CSS
+Experience: 2 Years

@@ -1,0 +1,4 @@
+Name: Tomasz
+Role: Developer
+Skills: Java, Excel, Turkish
+Experience: 2 Years

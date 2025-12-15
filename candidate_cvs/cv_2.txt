@@ -1,0 +1,4 @@
+Name: Tomasz
+Role: Developer
+Skills: Python, C++, SQL
+Experience: 2 Years

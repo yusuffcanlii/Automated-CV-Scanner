@@ -1,0 +1,4 @@
+Name: Ahmet
+Role: Developer
+Skills: HTML, Python, Turkish
+Experience: 2 Years

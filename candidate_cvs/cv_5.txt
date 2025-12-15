@@ -1,0 +1,4 @@
+Name: John
+Role: Developer
+Skills: Turkish, C++, Python
+Experience: 2 Years
